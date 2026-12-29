@@ -2,7 +2,7 @@
 
 I'm a Software Engineering student at **Thammasat University (Rangsit Campus)** with experience in **Web & Mobile Development**, **Database Design**, and **Project Coordination**. Currently seeking an internship where I can contribute to real-world products across development, QA, or project improvement
 
-- 🔭 **Currently building:** **Knowwa** — a vocabulary learning mobile app (Flutter/Dart) preparing for Apple App Store submission
+- **Currently building:** **Knowwa** — a vocabulary learning mobile app (Flutter/Dart) preparing for Apple App Store submission
 - **Highlight:** 3rd Place at NetBay's "Build a PDPA-ready RoPA System" Hackathon (**Cloudbinet**)
 - **Past Experience:** Frontend Development Intern at Smartclick Solution Co., Ltd. (React Native)
 - **Focus Areas:** Frontend/Mobile Engineering, Project Management, Business Analysis & QA
